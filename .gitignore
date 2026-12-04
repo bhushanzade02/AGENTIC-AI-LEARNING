@@ -1,2 +1,12 @@
-env-LangGraph
+# Virtual environment
+env-LangGraph/
+
+# Environment variables
 .env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
