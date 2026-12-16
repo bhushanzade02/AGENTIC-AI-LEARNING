@@ -1,5 +1,5 @@
 langgraph
 langchain
 langchain_openai 
-dotenvpip 
+dotenv
 langchain-google-genai
