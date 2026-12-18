@@ -1,0 +1,6 @@
+{
+  "pdf_path": "C:\\Users\\bhushan.zade\\Bhushan Personal\\Github\\AGENTIC-AI-LEARNING\\LangSmith\\langsmith-masterclass\\islr.pdf",
+  "chunk_size": 1000,
+  "chunk_overlap": 150,
+  "embedding_model": "models/gemini-embedding-001"
+}

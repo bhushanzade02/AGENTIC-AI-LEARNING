@@ -10,3 +10,30 @@ __pycache__/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
+
+
+
+# Virtual environments
+env/
+venv/
+.venv/
+chatbot-env/
+env-LangGraph/
+
+# Ignore virtual environments in any subfolder
+**/env/
+**/venv/
+**/.venv/
+**/chatbot-env/
+**/env-LangGraph/
+**/env-*/
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

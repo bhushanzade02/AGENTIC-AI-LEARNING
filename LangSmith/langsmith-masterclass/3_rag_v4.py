@@ -63,6 +63,7 @@ def _index_key(pdf_path: str, chunk_size: int, chunk_overlap: int, embed_model_n
 @traceable(name="load_index", tags=["index"])
 def load_index_run(index_dir: Path, embed_model_name: str):
     # emb = OpenAIEmbeddings(model=embed_model_name)
+    emb = GoogleGenerativeAIEmbeddings(model=embed_model_name)
 
     return FAISS.load_local(
         str(index_dir),
@@ -132,7 +133,7 @@ def setup_pipeline_and_query(
     question: str,
     chunk_size: int = 1000,
     chunk_overlap: int = 150,
-    embed_model_name: str = "text-embedding-3-small",
+    embed_model_name: str = "models/gemini-embedding-001",
     force_rebuild: bool = False,
 ):
     vectorstore = setup_pipeline(pdf_path, chunk_size, chunk_overlap, embed_model_name, force_rebuild)
